@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortgage calculator</title>
+    <link rel="stylesheet" href="mortgage.css">
+</head>
+<body>
+  <div class="calculator">
+    <div class="form">
+        <div class="header">
+            <h2>Mortgage Calculator</h2>
+            <a href="#">Clear All</a>
+        </div>
+
+        <div class="sub-div">
+          <label for="amount">Mortgage Amount</label>
+          <div class="insert first">
+              <span>&pound;</span>
+              <input type="text" id="amount" value="300,000">
+          </div>
+        </div>
+
+        <div class="desktop-view">
+            <div class="sub-div">
+                <label for="term">Mortgage Term</label>
+                <div class="insert">   
+                    <input type="number" id="term" value="25">
+                   <span>years</span>
+                </div>
+             </div>  
+
+              <div class="sub-div">
+                <label for="interest">Interest Rate</label>
+                <div class="insert">
+                  <input type="number" id="interest" value="5.25">
+                  <span>%</span>
+                </div>
+              </div>
+          </div>
+        
+
+       <div class="mortgage-type">
+             <label>Mortgage Type</label>
+            <div class="space-out">
+                  <div class="choose">
+                      <input type="radio" checked>
+                      <span> Repayment</span>
+                   </div>
+                        <div class="choose-me">
+                            <input type="radio">
+                            <span>Interest Only</span>
+                          </div>
+             </div>
+       </div>
+       <button>
+         <img src="icon-calculator.svg">
+         <span class="relay">Repayment</span>
+       </button>
+
+    </div>
+      <!--Results section-->
+    <div class="results">
+      <h3>Your results</h3>
+      <p class="again">
+        Your results are shown below based on the information<br>
+        you provided. To adjust the results, edit the form and<br>
+       click "calculate repayments" again.
+         
+      </p>
+     <div class="card">
+       <p>Your monthly repayments</p>
+        <div class="money">£1,797.74</div>
+        <hr>
+        
+        <p>Total you'll repay over the term</p>
+        <div class="total">£539,322.94</div>
+        </div>
+   </div>
+  </div>
+</body>
+</html>
